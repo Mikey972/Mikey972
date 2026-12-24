@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "sportsdata": {
+      "command": "uvx",
+      "args": ["sportsdata-mcp"],
+      "env": {
+        "SPORTSDATA_MCP_GROUPS": "official-stats,ufc"
+      }
+    }
+  }
+}
